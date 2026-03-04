@@ -1,0 +1,12 @@
+numpy>=1.26
+torch>=2.3
+transformers>=4.45
+datasets>=2.21
+peft>=0.12
+scikit-learn>=1.5
+faiss-cpu>=1.8
+fastapi>=0.112
+uvicorn>=0.30
+pydantic>=2.8
+tqdm>=4.66
+matplotlib>=3.9
